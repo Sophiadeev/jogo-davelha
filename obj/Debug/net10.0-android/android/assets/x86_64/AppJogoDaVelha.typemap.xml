@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="AppJogoDaVelha" mvid="cea812a4cdf4474a8d4a562b560f5bf8">
+  <java-to-managed>
+    <entry java-name="crc648dc4656dd717364b/MainActivity" managed-name="AppJogoDaVelha.MainActivity, AppJogoDaVelha" managed-type-token-id="33554441" />
+    <entry java-name="crc648dc4656dd717364b/MainApplication" managed-name="AppJogoDaVelha.MainApplication, AppJogoDaVelha" managed-type-token-id="33554442" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc648dc4656dd717364b/MainActivity" managed-name="AppJogoDaVelha.MainActivity, AppJogoDaVelha" managed-type-token-id="33554441" />
+    <entry java-name="crc648dc4656dd717364b/MainApplication" managed-name="AppJogoDaVelha.MainApplication, AppJogoDaVelha" managed-type-token-id="33554442" />
+  </managed-to-java>
+</api>
